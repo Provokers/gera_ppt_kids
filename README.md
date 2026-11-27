@@ -1,3 +1,3 @@
-# Gerador de PPT de outputs · P11803
+# Simulador Plus · P11803
 
-Plataforma interna Provokers para gerar o PPT de outputs do projeto Johnson's Baby & Kids. Acesso por senha. Dados oficiais do RJ (gerador v1.2).
+Plataforma interna Provokers do projeto Johnson's Baby & Kids. Duas abas (Simulador e Gerador de PPT) com uma única fonte de dados, a da Provokers RJ. Acesso por senha.
